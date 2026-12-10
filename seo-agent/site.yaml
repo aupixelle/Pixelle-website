@@ -56,15 +56,54 @@ competitors: []
 blog:
   posts_per_week: 1
   # Topics are picked from questions customers ask; this list is a starting pool.
+  # Used only once every spoke in topic_clusters is published.
   topic_pool:
     - How much does a website cost for a small business in Australia?
-    - Google Business Profile not showing on Maps? Common fixes
-    - Do I need a website if I have a Facebook page?
-    - Website vs. Instagram for tradies on the Gold Coast
-    - How long does SEO take for a local business?
-    - What to put on a website homepage (with Gold Coast examples)
     - Google Ads vs. Meta ads for local service businesses
-    - How to choose a web designer: 10 questions to ask
+
+# Topic clusters (topical authority). One pillar guide links to every spoke and
+# every spoke links back. The Wednesday blog run writes the next spoke with
+# status "queued", in this order, before using topic_pool. See
+# playbooks/blog-post.md, "Writing a spoke". The build links cluster posts to
+# each other automatically from the "cluster" field, so a new spoke only needs
+# cluster set and, ideally, a sentence linking to the pillar and one sibling.
+topic_clusters:
+  - cluster: small-business-websites
+    pillar:
+      title: The complete guide to small business websites
+      slug: small-business-website-guide
+      keyword: small business website guide
+    spokes:
+      - {title: "5 things every small business website needs to win customers", slug: 5-things-every-small-business-website-needs, status: published}
+      - {title: "How to get more Google reviews for your small business", slug: how-to-get-more-google-reviews-for-your-small-business, status: published}
+      - {title: "How much does a website cost on the Gold Coast?", slug: how-much-does-a-website-cost-on-the-gold-coast, status: published}
+      - {title: "Local SEO checklist for Gold Coast small businesses", slug: local-seo-checklist-gold-coast-small-business, status: published}
+      - {title: "How fast should a small business website load?", slug: how-fast-should-a-small-business-website-load, status: published}
+      - title: What to put on a small business homepage
+        slug: what-to-put-on-a-small-business-homepage
+        keyword: what to put on a small business homepage
+        angle: First-screen checklist (what, where, how to contact), then section-by-section table. Gold Coast trade, café and clinic examples. Link pillar, 5-things, speed.
+        status: queued
+      - title: Do I need a website if I have a Facebook page?
+        slug: do-i-need-a-website-if-i-have-a-facebook-page
+        keyword: do i need a website if i have a facebook page
+        angle: Comparison table (website vs Facebook vs Instagram vs Google Business Profile) on ownership, Google visibility, cost, control. Cover tradies who rely on Instagram. Link pillar, cost.
+        status: queued
+      - title: "How to choose a web designer: questions to ask before you sign"
+        slug: how-to-choose-a-web-designer
+        keyword: how to choose a web designer
+        angle: Numbered list of questions with why each matters and what a good answer sounds like; red flags list. Link pillar, cost, speed.
+        status: queued
+      - title: How long does SEO take for a local business?
+        slug: how-long-does-seo-take-for-a-local-business
+        keyword: how long does seo take local business
+        angle: Honest timeline table (weeks 1-4, months 1-3, 3-6, 6-12) matching what /seo/ already says; what speeds it up. Link pillar, local SEO checklist, reviews.
+        status: queued
+      - title: Google Business Profile not showing on Maps? Common fixes
+        slug: google-business-profile-not-showing-on-maps
+        keyword: google business profile not showing on maps
+        angle: Answer first, then a cause / how to check / fix table (verification, suspension, category, service-area setup, duplicates). Only Google's own documented rules. Link pillar, local SEO checklist, reviews.
+        status: queued
 
 # What ships with a pull request only, and what the agent may change on its own.
 # Every change goes through a pull request that Sid merges; nothing is pushed

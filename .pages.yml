@@ -40,6 +40,19 @@ content:
         type: text
         required: true
         description: One or two sentences (about 150 characters). Google often shows this under your link in search results.
+      - name: answer
+        label: Short answer (optional)
+        type: text
+        description: A direct 40 to 60 word answer to the headline, shown right under it. AI assistants and Google often quote this. Leave empty to show the short summary instead.
+      - name: cluster
+        label: Guide this post belongs to (optional)
+        type: string
+        description: Posts with the same guide name link to each other automatically. Use small-business-websites for posts in the small business website guide.
+      - name: pillar
+        label: This is the main guide page
+        type: boolean
+        default: false
+        description: Tick only on the one hub article of a guide. It lists every other post in the guide.
       - name: date
         label: Publish date
         type: date
