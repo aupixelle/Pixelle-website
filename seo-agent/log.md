@@ -2,6 +2,13 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-10 · Audit and fix (daily, PR #3)
+- **Fired by:** daily schedule (run on demand).
+- **Changed:** titles on 32 pages, meta descriptions on 6 location pages, blog
+  `seo_title` field.
+- **Result:** audit findings 43 → 5 (remaining: thin blog index, one
+  false-positive FAQ heading, 3 info).
+
 ## 2026-12-10 · Windsor.ai connected, baseline data
 - **Fired by:** Search Console and Business Profile connected in Windsor.ai.
 - **Found:** ~11 clicks / 745 impressions in 28 days, nearly all from brand

@@ -5,6 +5,9 @@
   "build": {
     "command": "node scripts/build.mjs"
   },
+  // Branch builds run `npx wrangler preview`, which needs this block (it can
+  // stay empty: previews reuse the settings above).
+  "previews": {},
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
