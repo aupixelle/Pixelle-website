@@ -209,6 +209,18 @@ function card(p) {
   return `<a class="bcard" href="/blog/${p.slug}/">${img}<span class="bmeta"><time datetime="${isoDate(p.date)}">${fmtDate(p.date)}</time></span><b>${esc(plain(p.title))}</b><span class="bdesc">${esc(plain(p.description))}</span></a>`;
 }
 
+// A post's "Quick answers" section (an <h2> containing "Quick answers", then
+// <h3> questions each followed by their answer) also becomes FAQPage schema.
+function faqSchema(body = '', url) {
+  const m = String(body).match(/<h2[^>]*>[^<]*Quick answers[^<]*<\/h2>([\s\S]*?)(?=<h2|$)/i);
+  if (!m) return [];
+  const items = [...m[1].matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3|$)/gi)]
+    .map(([, q, a]) => [plain(q), plain((a.match(/<p[^>]*>[\s\S]*?<\/p>/i) || [a])[0])])
+    .filter(([q, a]) => q && a);
+  if (!items.length) return [];
+  return [{ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+}
+
 function buildBlog() {
   const tpl = read(path.join(PUB, 'seo', 'index.html'));
   const ctaMatch = tpl.match(/<div class="ctab">[\s\S]*?<\/div>\s*<\/div>\s*(?=<\/main>)/);
@@ -229,6 +241,20 @@ function buildBlog() {
   </div>
 </section>
 <section class="band"><div class="wrap">${listHtml}</div></section>
+<section class="band tint"><div class="wrap prose">
+  <span class="lbl">About this blog</span>
+  <h2>Straight answers for <em>small business owners.</em></h2>
+  <p>Pixelle is a web design and digital marketing studio on the Gold Coast. We write this blog for busy owners of cafés, trades, salons, clinics and shops who want more customers from Google without learning a new job.</p>
+  <p>Every article answers a question our clients ask us: how much a website should cost, how to rank on Google Maps, how to get more reviews, whether ads are worth it, and what to put on your homepage. No jargon, no hype, just steps you can follow this week.</p>
+  <h3>Popular topics</h3>
+  <ul>
+    <li><a href="/web-design/">Websites</a>: what a good small business website needs, and what it costs.</li>
+    <li><a href="/seo/">Local SEO</a>: showing up when people nearby search for what you do.</li>
+    <li><a href="/google-business-profile/">Google Business Profile</a>: reviews, photos and getting onto Google Maps.</li>
+    <li><a href="/social-media/">Social media</a> and <a href="/google-ads/">Google and Meta ads</a>: when they pay off, and when to wait.</li>
+  </ul>
+  <p>New articles go up every week. Got a question you'd like answered? <a href="/#contact">Send it to us</a> and we may write about it.</p>
+</div></section>
 ${cta}`;
   write(
     path.join(PUB, 'blog', 'index.html'),
@@ -301,6 +327,7 @@ ${cta}`;
               isPartOf: { '@id': blogUrl + '#blog' },
             },
             breadcrumb(url, [['Home', `${SITE}/`], ['Blog', blogUrl], [plain(p.title), url]]),
+            ...faqSchema(p.body, url),
           ],
         },
         main,

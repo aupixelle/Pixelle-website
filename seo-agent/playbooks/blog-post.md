@@ -17,7 +17,9 @@ customers search for, in Pixelle's voice, and links into the service pages.
    - Local, concrete examples (Gold Coast, Brisbane, Logan, Ipswich, Springfield).
    - 2–4 internal links to the relevant service or location pages, plus
      `/#contact` once near the end.
-   - A short "Quick answers" section at the end with 3–4 Q&As.
+   - A short "Quick answers" section at the end: `<h2>Quick answers</h2>`, then
+     3–4 `<h3>` questions each followed by a one-paragraph `<p>` answer. The
+     build turns this into FAQPage schema automatically.
    - Only facts from `public/llms.txt` about Pixelle's services and prices.
      General facts about Google and the web must be current: check them with a
      web search and don't state anything you couldn't verify.
