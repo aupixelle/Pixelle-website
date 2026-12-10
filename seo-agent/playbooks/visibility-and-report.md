@@ -8,13 +8,17 @@ write a plain-English summary of the week.
 - Pull Search Console data through the **Windsor.ai** connector (connector id
   `searchconsole`, site `sc-domain:pixelle.au` or `https://pixelle.au/`):
   1. `get_connectors` to confirm a `searchconsole` account is connected.
-  2. `get_fields` for `searchconsole` to get the exact field ids for query,
-     page, date, clicks, impressions, CTR and position (never guess them).
+  2. Field ids (checked 2026-12-10; re-check with `get_fields` if a call
+     fails): `query`, `page`, `date`, `clicks`, `impressions`, `ctr`,
+     `position`. Account: `sc-domain:pixelle.au`.
   3. `get_data` twice, for the last 7 days and the 7 days before, broken down
      by query and page. Save both as `reports/gsc-<date>.json`.
   Search Console data lags 2–3 days; say so in the report.
-- If Windsor.ai also has `google_my_business` connected, pull the profile's
-  searches, views, calls, website clicks and new reviews for the same weeks
+- Windsor.ai also has `google_my_business` connected (location
+  `locations/5997890670600773529`). Pull `impressions`, `call_clicks`,
+  `website_clicks`, `direction_requests`, `review_count`,
+  `review_total_count`, `review_average_rating_total`, and the top
+  `search_keyword` / `search_keyword_value` rows for the same weeks
   and include them in the report. Never reply to reviews or edit the profile
   from a scheduled run.
 - If Windsor.ai or its Search Console account isn't available, for each `target_keywords` entry, run a web search for the keyword

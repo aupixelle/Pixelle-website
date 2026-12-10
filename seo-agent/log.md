@@ -2,6 +2,14 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-10 · Windsor.ai connected, baseline data
+- **Fired by:** Search Console and Business Profile connected in Windsor.ai.
+- **Found:** ~11 clicks / 745 impressions in 28 days, nearly all from brand
+  searches; no impressions yet for Gold Coast keywords; `/web-design/` and
+  `/social-media/` average positions 9.4 and 8.3; Business Profile has 1 review.
+  Report: `reports/baseline-2026-12-10.md`.
+- **Changed:** nothing on the site.
+
 ## 2026-12-10 · Setup and baseline audit
 - **Fired by:** initial setup.
 - **Audit:** 42 pages, 0 high-severity findings. 32 titles over 60 characters
