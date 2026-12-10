@@ -1,0 +1,74 @@
+# SEO agent settings for pixelle.au.
+# Edit freely: the agent re-reads this file on every run.
+
+site:
+  url: https://pixelle.au/
+  domain: pixelle.au
+  built_files: public          # the agent audits these files directly
+  blog_content: content/blog   # new posts go here as JSON (Pages CMS format)
+  language: en-AU
+
+brand:
+  name: Pixelle
+  aliases: [pixelle.au]
+  location: Gold Coast, Queensland, Australia
+  voice: >
+    Friendly, plain-English and practical, written for busy small-business
+    owners (tradies, cafés, salons, clinics). Australian spelling. Short
+    paragraphs, concrete examples from the Gold Coast and South East Queensland,
+    no hype or jargon, no em dashes. Never invent prices, clients, results or
+    reviews: use only facts from public/llms.txt and the site itself.
+
+# Google keywords to win. The agent checks positions (Search Console when
+# connected, live search otherwise) and re-optimises a page when one drops.
+target_keywords:
+  - {keyword: web design gold coast, page: /}
+  - {keyword: website design gold coast, page: /web-design/}
+  - {keyword: small business website gold coast, page: /web-design/}
+  - {keyword: cheap website gold coast, page: /web-design/}
+  - {keyword: seo gold coast, page: /seo/}
+  - {keyword: local seo gold coast, page: /seo/}
+  - {keyword: google business profile setup gold coast, page: /google-business-profile/}
+  - {keyword: social media management gold coast, page: /social-media/}
+  - {keyword: google ads management gold coast, page: /google-ads/}
+  - {keyword: web design brisbane, page: /web-design-brisbane/}
+  - {keyword: web design logan, page: /web-design-logan/}
+  - {keyword: web design ipswich, page: /web-design-ipswich/}
+  - {keyword: web design springfield qld, page: /web-design-spring-mountain/}
+
+# Questions people ask AI assistants. The agent checks whether Pixelle is
+# named or cited in the answers, and which competitors are named instead.
+ai_questions:
+  - Who is a good affordable web designer on the Gold Coast for a small business?
+  - How much does a small business website cost on the Gold Coast?
+  - Which agency does local SEO for tradies on the Gold Coast?
+  - Who can set up and manage my Google Business Profile on the Gold Coast?
+  - Can you recommend a web designer in Logan or Ipswich, Queensland?
+  - Who builds websites for small businesses in Springfield or Spring Mountain QLD?
+  - What is the cheapest way to get a professional website for my small business in Brisbane?
+  - Who manages Instagram and Facebook posts for small businesses on the Gold Coast?
+
+ai_location: {city: Gold Coast, region: Queensland, country: AU, timezone: Australia/Brisbane}
+
+# Leave empty to let the agent fill this from the businesses AI answers name.
+competitors: []
+
+blog:
+  posts_per_week: 1
+  # Topics are picked from questions customers ask; this list is a starting pool.
+  topic_pool:
+    - How much does a website cost for a small business in Australia?
+    - Google Business Profile not showing on Maps? Common fixes
+    - Do I need a website if I have a Facebook page?
+    - Website vs. Instagram for tradies on the Gold Coast
+    - How long does SEO take for a local business?
+    - What to put on a website homepage (with Gold Coast examples)
+    - Google Ads vs. Meta ads for local service businesses
+    - How to choose a web designer: 10 questions to ask
+
+# What ships with a pull request only, and what the agent may change on its own.
+# Every change goes through a pull request that Sid merges; nothing is pushed
+# to main directly, because merging to main publishes the site.
+approvals:
+  pull_request_for_everything: true
+  copy_rewrites_need_note: true   # say in the PR which visible text changed and why
