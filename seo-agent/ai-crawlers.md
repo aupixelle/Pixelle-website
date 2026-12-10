@@ -16,8 +16,9 @@ the single source of truth and names every major bot on purpose.
 Cloudflare can block bots before they ever read robots.txt. Keep these settings:
 
 - **AI Crawl Control > Security**: no crawler blocked except Bytespider (optional).
-  On 2026-12-11 these were blocked and need unblocking: ChatGPT-User, Claude-User,
+  On 2026-12-11 these were blocked and were unblocked the same day: ChatGPT-User, Claude-User,
   Perplexity-User, DuckAssistBot, MistralAI-User, Meta-ExternalFetcher, Grok Bot, Manus Bot.
+- **AI Crawl Control > Security > Settings (AI bot access)**: Search, Agents and Training all "Allow (do not block)". Set on 2026-12-11; this also removed the managed robots.txt block.
 - **AI Crawl Control > Overview > Bot Preference Sync / managed robots.txt**: off.
   When on, Cloudflare prepends its own rules, which on 2026-12-11 disallowed GPTBot,
   ClaudeBot, Google-Extended, Applebot-Extended, ChatGPT-User, Claude-User,
