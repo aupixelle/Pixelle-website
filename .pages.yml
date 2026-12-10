@@ -1,0 +1,202 @@
+# Pages CMS settings (https://pagescms.org)
+# Sign in at https://app.pagescms.org with GitHub and open this repository.
+# After you save, the site rebuilds and goes live on pixelle.au in a minute or two.
+
+media:
+  input: public/uploads
+  output: /uploads
+  categories: [image]
+  rename: safe
+  maxsize: 4MB
+
+content:
+  - name: blog
+    label: Blog posts
+    type: collection
+    path: content/blog
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    create:
+      label: Write a new post
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: The headline. Put the main words people search for near the start, for example "How much does a website cost on the Gold Coast?"
+      - name: description
+        label: Short summary
+        type: text
+        required: true
+        description: One or two sentences (about 150 characters). Google often shows this under your link in search results.
+      - name: date
+        label: Publish date
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: image
+        label: Cover image (optional)
+        type: image
+        description: A wide photo works best (landscape, about 1200 x 675 pixels).
+      - name: image_alt
+        label: Describe the cover image
+        type: string
+        description: A few words about what is in the photo. Helps Google and people using screen readers.
+      - name: body
+        label: Article
+        type: rich-text
+        options:
+          format: html
+      - name: draft
+        label: Save as draft (hide from the website)
+        type: boolean
+        default: false
+
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - name: label
+            label: Small line above the heading
+            type: string
+          - name: heading_line_1
+            label: Heading, line 1
+            type: string
+          - name: heading_line_2
+            label: Heading, line 2
+            type: string
+          - name: heading_highlight
+            label: Heading, highlighted last line
+            type: string
+          - name: intro
+            label: Intro paragraph
+            type: text
+      - name: pricing_websites
+        label: Prices, Websites tab
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Package name
+            type: string
+          - name: price
+            label: Price
+            type: string
+            description: Include the dollar sign, for example $490
+          - name: per
+            label: Price note
+            type: string
+            description: For example one-off, /month or /year
+          - name: description
+            label: One-line description
+            type: string
+          - name: features
+            label: What's included
+            type: string
+            list: true
+          - name: popular
+            label: Highlight this package
+            type: boolean
+          - name: badge
+            label: Highlight label (optional)
+            type: string
+            description: Shown when highlighted. Leave empty for "Most popular".
+          - name: button
+            label: Button text (optional)
+            type: string
+            description: Leave empty for "Choose" plus the package name.
+      - name: pricing_monthly
+        label: Prices, Monthly tab
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Package name
+            type: string
+          - name: price
+            label: Price
+            type: string
+            description: Include the dollar sign, for example $490
+          - name: per
+            label: Price note
+            type: string
+            description: For example one-off, /month or /year
+          - name: description
+            label: One-line description
+            type: string
+          - name: features
+            label: What's included
+            type: string
+            list: true
+          - name: popular
+            label: Highlight this package
+            type: boolean
+          - name: badge
+            label: Highlight label (optional)
+            type: string
+            description: Shown when highlighted. Leave empty for "Most popular".
+          - name: button
+            label: Button text (optional)
+            type: string
+            description: Leave empty for "Choose" plus the package name.
+      - name: pricing_yearly
+        label: Prices, Yearly tab
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Package name
+            type: string
+          - name: price
+            label: Price
+            type: string
+            description: Include the dollar sign, for example $490
+          - name: per
+            label: Price note
+            type: string
+            description: For example one-off, /month or /year
+          - name: description
+            label: One-line description
+            type: string
+          - name: features
+            label: What's included
+            type: string
+            list: true
+          - name: popular
+            label: Highlight this package
+            type: boolean
+          - name: badge
+            label: Highlight label (optional)
+            type: string
+            description: Shown when highlighted. Leave empty for "Most popular".
+          - name: button
+            label: Button text (optional)
+            type: string
+            description: Leave empty for "Choose" plus the package name.
+      - name: pricing_note
+        label: Small print under the prices
+        type: text
+      - name: faq
+        label: Questions and answers (FAQ)
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Question
+            type: string
+          - name: answer
+            label: Answer
+            type: text

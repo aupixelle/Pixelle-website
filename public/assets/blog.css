@@ -1,0 +1,24 @@
+/* Blog pages (generated from the CMS by scripts/build.mjs) */
+.bhero h1{font-size:clamp(36px,5.4vw,72px);max-width:20ch}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:36px}
+.bcard{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);background:var(--paper,#faf4ed);border:1px solid var(--line);border-radius:24px;overflow:hidden;padding:0 0 26px;transition:border-color .3s,transform .3s}
+.bcard:hover{border-color:var(--mint);transform:translateY(-3px)}
+.bcard img,.bcard .bph{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:linear-gradient(135deg,#285ae3,#3a96ff)}
+.bcard>span,.bcard>b{position:static;transform:none}
+.bcard .bmeta,.bcard b,.bcard .bdesc{padding:0 24px}
+.bcard .bmeta{margin-top:14px;font-size:13px;color:var(--soft);font-family:"Geist Mono",ui-monospace,monospace}
+.bcard b{font-size:21px;line-height:1.25;letter-spacing:-.02em}
+.bcard .bdesc{font-size:15px;color:var(--soft)}
+.post{max-width:760px;font-size:18px;line-height:1.7}
+.post p,.post li{color:var(--soft)}
+.post h2{font-size:clamp(26px,3vw,36px);margin:1.6em 0 .5em}
+.post h3{font-size:clamp(20px,2.2vw,26px);margin:1.4em 0 .4em}
+.post a{color:var(--mint)}
+.post img{max-width:100%;height:auto;border-radius:18px;margin:1.2em 0}
+.post .bcover{margin:0 0 1.6em}
+.post blockquote{margin:1.4em 0;padding:4px 0 4px 22px;border-left:4px solid var(--mint)}
+.post ul,.post ol{padding-left:1.3em}
+.post li{margin:.35em 0}
+html.dark .bcard{background:#0b1222}
+.bdate{margin-top:22px;font-size:14px;color:var(--soft);font-family:"Geist Mono",ui-monospace,monospace}
+@media(max-width:600px){.bhero h1{font-size:36px;max-width:none}}

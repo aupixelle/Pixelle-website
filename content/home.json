@@ -1,0 +1,189 @@
+{
+  "hero": {
+    "label": "Web design and digital marketing · Gold Coast",
+    "heading_line_1": "We build",
+    "heading_line_2": "websites that",
+    "heading_highlight": "get found.",
+    "intro": "Pixelle designs fast, beautiful websites, then grows them with SEO, social media, Google Business Profile and ads. Based on the Gold Coast, working with businesses everywhere."
+  },
+  "pricing_websites": [
+    {
+      "name": "Starter",
+      "price": "$490",
+      "per": "one-off",
+      "description": "A sharp one-page website to get you online fast.",
+      "features": [
+        "1-page website",
+        "Mobile-first design",
+        "Contact form and click-to-call",
+        "Basic SEO setup",
+        "Live in about 1 week"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": ""
+    },
+    {
+      "name": "Business",
+      "price": "$1,290",
+      "per": "one-off",
+      "description": "A complete website for an established local business.",
+      "features": [
+        "Up to 5 pages",
+        "Custom design for your brand",
+        "Local SEO setup",
+        "Google Business Profile setup",
+        "Live in about 2 weeks"
+      ],
+      "popular": true,
+      "badge": "",
+      "button": ""
+    },
+    {
+      "name": "Growth",
+      "price": "$2,490",
+      "per": "one-off",
+      "description": "For businesses that sell online or take bookings.",
+      "features": [
+        "Up to 10 pages",
+        "Online shop or booking system",
+        "Full SEO setup",
+        "Google Business Profile setup",
+        "Live in about 3 weeks"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": ""
+    }
+  ],
+  "pricing_monthly": [
+    {
+      "name": "Website care",
+      "price": "$49",
+      "per": "/month",
+      "description": "Keep your site fast, safe and up to date.",
+      "features": [
+        "Hosting and security updates",
+        "Backups",
+        "Small edits each month"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": ""
+    },
+    {
+      "name": "Local SEO",
+      "price": "$390",
+      "per": "/month",
+      "description": "Get found on Google and Maps.",
+      "features": [
+        "On-page SEO",
+        "Google Business posts",
+        "Monthly report"
+      ],
+      "popular": true,
+      "badge": "",
+      "button": ""
+    },
+    {
+      "name": "Social media",
+      "price": "$490",
+      "per": "/month",
+      "description": "Stay active on Instagram and Facebook.",
+      "features": [
+        "12 designed posts a month",
+        "Captions and scheduling",
+        "Google or Meta ads from $390/month"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": ""
+    }
+  ],
+  "pricing_yearly": [
+    {
+      "name": "Domain name",
+      "price": "$49",
+      "per": "/year",
+      "description": "Your web address, registered in your name.",
+      "features": [
+        ".au or .com.au domain",
+        "Renewed for you each year",
+        "Other extensions priced on request"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": "Add this"
+    },
+    {
+      "name": "Hosting and SSL",
+      "price": "$149",
+      "per": "/year",
+      "description": "Fast, secure hosting for your website.",
+      "features": [
+        "Global fast hosting",
+        "SSL security padlock",
+        "Uptime monitoring"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": "Add this"
+    },
+    {
+      "name": "Business email",
+      "price": "$99",
+      "per": "/year per mailbox",
+      "description": "A professional address like you@yourbusiness.au.",
+      "features": [
+        "Email on your own domain",
+        "Works on phone and computer",
+        "Setup included"
+      ],
+      "popular": false,
+      "badge": "",
+      "button": "Add this"
+    },
+    {
+      "name": "Website care, yearly",
+      "price": "$490",
+      "per": "/year",
+      "description": "Everything in monthly care, with 2 months free.",
+      "features": [
+        "Hosting and SSL included",
+        "Updates and backups",
+        "Small edits all year",
+        "Save $98 vs monthly"
+      ],
+      "popular": true,
+      "badge": "Best value",
+      "button": "Choose yearly care"
+    }
+  ],
+  "pricing_note": "Ad spend is paid directly to Google or Meta and is separate from our fee. Domain prices vary by extension. Monthly plans run month to month with 30 days' notice to cancel. A 50% deposit starts any website.",
+  "faq": [
+    {
+      "question": "Do you only work with Gold Coast businesses?",
+      "answer": "No. We're based on the Gold Coast and love meeting locals in person, including Brisbane, Logan and Ipswich. We also work with businesses in Sydney, Melbourne, Canberra, Adelaide, Perth, Hobart and Darwin, and overseas, over video call and email."
+    },
+    {
+      "question": "How long does a website take?",
+      "answer": "About 1 week for Starter and 2 weeks for Business, once we have your logo, photos and details. Sites with shops or bookings take around 3 weeks."
+    },
+    {
+      "question": "Do I need to write the words myself?",
+      "answer": "Not unless you want to. Business and Growth include copywriting: you tell us about your business and we write clear, friendly copy for you to approve."
+    },
+    {
+      "question": "What about my domain and hosting?",
+      "answer": "We help you register your domain in your own name and host your site on a fast, secure modern platform. Website care keeps it all updated for $49 a month."
+    },
+    {
+      "question": "How do payments work?",
+      "answer": "A 50% deposit to start and the rest when your site is ready to launch. Monthly plans are billed at the start of each month."
+    },
+    {
+      "question": "Can I update the website myself?",
+      "answer": "Yes. We'll show you how to make simple changes, or you can send them to us. Small edits are included in Website care."
+    }
+  ]
+}
