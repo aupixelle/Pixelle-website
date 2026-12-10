@@ -31,6 +31,10 @@ content:
         type: string
         required: true
         description: The headline. Put the main words people search for near the start, for example "How much does a website cost on the Gold Coast?"
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: A shorter title for Google search results, about 50 characters. Leave empty to use the headline.
       - name: description
         label: Short summary
         type: text

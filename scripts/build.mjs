@@ -234,7 +234,7 @@ ${cta}`;
     path.join(PUB, 'blog', 'index.html'),
     shell(tpl, {
       url: blogUrl,
-      title: 'Blog: Website and Marketing Tips for Small Businesses',
+      title: 'Blog: Small Business Website and Marketing Tips',
       description: 'Plain-English tips from Pixelle on websites, local SEO, Google Business Profile, social media and ads for small businesses.',
       jsonld: {
         '@context': 'https://schema.org',
