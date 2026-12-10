@@ -44,3 +44,7 @@ Location pages: https://pixelle.au/locations/
 - [About](https://pixelle.au/about/): Who Pixelle is, where it works, business details, and how it differs from similarly named businesses.
 - [Blog](https://pixelle.au/blog/): Plain-English tips on websites, local SEO, Google Business Profile, social media and ads for small businesses.
 - [Web design Brisbane](https://pixelle.au/web-design-brisbane/): Web design and SEO for Brisbane small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile. Meet in person or online.
+
+## AI crawler access
+
+AI search, answer and training crawlers are welcome to read and cite this site. See https://pixelle.au/robots.txt for the per-bot rules.

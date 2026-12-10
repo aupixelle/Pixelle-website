@@ -67,3 +67,5 @@ cadence. Read it first on every run.
 Title: `SEO agent: <job> (<date>)`. Body sections: **What fired this**,
 **Changes** (file by file, one line each), **Visible copy changes** (before → after,
 or "None"), **Why it should help**, **Checks run**.
+
+- **AI crawlers:** follow `seo-agent/ai-crawlers.md`. Never add a Disallow for a search, answer or user-triggered AI bot without Sid's approval.
