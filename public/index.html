@@ -7,7 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap"></noscript>
 <title>Web Design Gold Coast | Websites, SEO &amp; Marketing | Pixelle</title>
 <meta name="description" content="Gold Coast web design and digital marketing. Fast, custom websites from $490, plus SEO, Google Business Profile, social media and ads. Free quote.">
 <link rel="canonical" href="https://pixelle.au/">
@@ -2180,7 +2181,8 @@ if(!RM&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>
 const b=document.getElementById('build');if(b&&!RM){let raf=0;const up=()=>{raf=0;const r=b.getBoundingClientRect(),h=b.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,-r.top/h));b.style.setProperty('--p',p.toFixed(4))};addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(up)},{passive:true});addEventListener('resize',up);up();
 let go=0;const ok=(()=>{try{const c=document.createElement('canvas');return!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}})();
 const load=()=>{if(go||!ok)return;go=1;(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>import(new URL('assets/pixelle-3d.js',document.baseURI).href)).then(m=>{m.init(b);up()}).catch(e=>console.warn('3D off',e))};
-if('IntersectionObserver' in window){const lo=new IntersectionObserver(es=>{if(es[0].isIntersecting){lo.disconnect();load()}},{rootMargin:'150% 0px'});lo.observe(b)}else load()}
+const idle=f=>{const run=()=>('requestIdleCallback' in window?requestIdleCallback(f,{timeout:2500}):setTimeout(f,300));document.readyState==='complete'?run():addEventListener('load',run,{once:true})};
+if('IntersectionObserver' in window){const lo=new IntersectionObserver(es=>{if(es[0].isIntersecting){lo.disconnect();idle(load)}},{rootMargin:'150% 0px'});lo.observe(b)}else idle(load)}
 const g=document.querySelector('.giant');if(g){const t=g.querySelector('.gt');const c=document.createElement('span');c.className='gc';g.appendChild(c);
 const pos=()=>{if(t){g.style.setProperty('--gl',t.offsetLeft+'px');g.style.setProperty('--gr',(t.offsetLeft+t.offsetWidth)+'px')}};
 const on=()=>{if(g.classList.contains('on'))return;pos();g.classList.add('on');removeEventListener('scroll',chk)};

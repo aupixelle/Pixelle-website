@@ -60,3 +60,7 @@ Write `reports/weekly-<date>.md`, under 300 words, in plain English:
 
 Commit the reports and log entry in a PR titled `SEO agent: weekly report (<date>)`
 and put the report text in the PR body, so it can be read without opening files.
+
+## AI crawler check
+
+Open https://pixelle.au/robots.txt (built-in browser). If it contains "BEGIN Cloudflare Managed" or any Disallow for a bot that `seo-agent/ai-crawlers.md` allows, flag it at the top of the report.
