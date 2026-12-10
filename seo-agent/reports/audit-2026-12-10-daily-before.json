@@ -1,0 +1,765 @@
+{
+  "site": "https://pixelle.au/",
+  "date": "2026-12-10",
+  "pages_crawled": 42,
+  "pages": [
+    {
+      "url": "https://pixelle.au/",
+      "title": "Web Design Gold Coast | Websites, SEO & Digital Marketing | Pixelle",
+      "description": "Gold Coast web design and digital marketing. Fast, custom websites from $490, plus SEO, Google Business Profile, social media and ads. Free quote.",
+      "words": 1711,
+      "schema": [
+        "ProfessionalService",
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/google-ads/",
+      "title": "Google Ads & Meta Ads Management Australia | pixelle",
+      "description": "Google Ads and Facebook and Instagram ads management for small businesses, tracked to real calls and enquiries. From $390 a month plus ad spend.",
+      "words": 601,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/google-business-profile/",
+      "title": "Google Business Profile Setup & Management | pixelle",
+      "description": "Get your business on Google Maps and 'near me' searches. Google Business Profile setup, optimisation, posts and review help for Australian small businesses.",
+      "words": 672,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/locations/",
+      "title": "Web Design Locations | Gold Coast, Australia & Worldwide | pixelle",
+      "description": "Websites and SEO for businesses on the Gold Coast, in Brisbane, Logan, Ipswich and Spring Mountain, across every Australian city, and worldwide.",
+      "words": 583,
+      "schema": [
+        "CollectionPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/seo/",
+      "title": "Local SEO Services Australia | Get Found on Google | pixelle",
+      "description": "Local SEO for small businesses: on-page SEO, Google Business Profile, local listings and a plain-English monthly report. $390 a month, no lock-in contracts.",
+      "words": 697,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/social-media/",
+      "title": "Social Media Management for Small Businesses | pixelle",
+      "description": "12 designed, on-brand posts a month for Instagram and Facebook, with captions and scheduling. $490 a month for Australian small businesses, no lock-in.",
+      "words": 593,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-adelaide/",
+      "title": "Web Design Adelaide | Small Business Websites & Local SEO | pixelle",
+      "description": "Custom websites for Adelaide small businesses from $490 including GST. Mobile-first design, local SEO and Google Business Profile, with fixed quotes and online meetings.",
+      "words": 683,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-auckland/",
+      "title": "Web Design Auckland | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Auckland small businesses from an Australian studio. Fast, custom websites with fixed prices from $490 AUD, run over video call.",
+      "words": 734,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-ballarat/",
+      "title": "Web Design Ballarat | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Ballarat small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 699,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-bendigo/",
+      "title": "Web Design Bendigo | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Bendigo small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 694,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-brisbane/",
+      "title": "Web Design Brisbane | Websites & SEO for Small Business | pixelle",
+      "description": "Web design and SEO for Brisbane small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile. Meet in person or online.",
+      "words": 770,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-cairns/",
+      "title": "Web Design Cairns | Tourism & Small Business Websites | pixelle",
+      "description": "Web design and SEO for Cairns tourism operators and small businesses. Fast, custom websites from $490 including GST, booking systems and local SEO.",
+      "words": 693,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-canberra/",
+      "title": "Web Design Canberra | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Canberra small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 717,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-central-coast/",
+      "title": "Web Design Central Coast NSW | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Central Coast NSW small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile.",
+      "words": 714,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-christchurch/",
+      "title": "Web Design Christchurch | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Christchurch and Canterbury businesses from an Australian studio. Custom websites with fixed prices from $490 AUD.",
+      "words": 707,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-darwin/",
+      "title": "Web Design Darwin | Small Business Websites & SEO NT | pixelle",
+      "description": "Web design and SEO for Darwin and Northern Territory small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile.",
+      "words": 696,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-geelong/",
+      "title": "Web Design Geelong | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Geelong and Surf Coast small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile.",
+      "words": 696,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-hobart/",
+      "title": "Web Design Hobart | Small Business Websites & SEO Tasmania | pixelle",
+      "description": "Web design and SEO for Hobart and Tasmanian small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 698,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-ipswich/",
+      "title": "Web Design Ipswich | Websites & Local SEO for Small Business | pixelle",
+      "description": "Web design and local SEO for Ipswich small businesses. Fast, custom websites from $490 including GST, Google Business Profile setup, and in-person meetings.",
+      "words": 753,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-launceston/",
+      "title": "Web Design Launceston | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Launceston and northern Tasmania businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile.",
+      "words": 700,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-logan/",
+      "title": "Web Design Logan | Small Business Websites & Local SEO | pixelle",
+      "description": "Web design and local SEO for Logan small businesses. Fast, custom websites from $490 including GST, Google Business Profile setup, and in-person meetings.",
+      "words": 748,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-london/",
+      "title": "Web Design London | Websites & SEO for Small Business | pixelle",
+      "description": "Custom websites and SEO for London small businesses, built by an Australian studio over video call. Fixed prices from $490 AUD and a live preview before launch.",
+      "words": 701,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-mackay/",
+      "title": "Web Design Mackay | Small Business Websites & Local SEO | pixelle",
+      "description": "Web design and local SEO for Mackay and Whitsunday businesses. Fast, custom websites from $490 including GST, plus Google Business Profile setup.",
+      "words": 685,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-melbourne/",
+      "title": "Web Design Melbourne | Small Business Websites & SEO | pixelle",
+      "description": "Custom websites for Melbourne small businesses from $490 including GST. Mobile-first design, local SEO and Google Business Profile. Fixed quotes, online meetings.",
+      "words": 695,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-new-york/",
+      "title": "Web Design New York | Small Business Websites & SEO | pixelle",
+      "description": "Custom websites and SEO for New York small businesses, built by an Australian studio over video call. Fixed prices from $490 AUD and a live preview before launch.",
+      "words": 704,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-newcastle/",
+      "title": "Web Design Newcastle NSW | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Newcastle and Hunter small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 703,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-paris/",
+      "title": "Web Design Paris | English Websites & SEO for Business | pixelle",
+      "description": "Custom websites and SEO for Paris businesses that want to reach English-speaking customers. Built by an Australian studio, fixed prices from $490 AUD.",
+      "words": 679,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-perth/",
+      "title": "Web Design Perth | Affordable Websites for Small Business | pixelle",
+      "description": "Affordable custom websites for Perth small businesses from $490 including GST. Local SEO, Google Business Profile and ads, managed online with fixed quotes.",
+      "words": 711,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-spring-mountain/",
+      "title": "Web Design Spring Mountain & Springfield QLD | pixelle",
+      "description": "Web design and local SEO for Spring Mountain, Springfield and Greater Springfield businesses. Custom websites from $490 inc GST. Meet in person.",
+      "words": 739,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-sunshine-coast/",
+      "title": "Web Design Sunshine Coast | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Sunshine Coast small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile setup.",
+      "words": 711,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-sydney/",
+      "title": "Web Design Sydney | Affordable Small Business Websites | pixelle",
+      "description": "Affordable, custom websites for Sydney small businesses from $490 including GST. Local SEO, Google Business Profile and ads. Fixed quotes, video call meetings.",
+      "words": 743,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-toowoomba/",
+      "title": "Web Design Toowoomba | Small Business Websites & SEO | pixelle",
+      "description": "Web design and local SEO for Toowoomba and Darling Downs businesses. Fast, custom websites from $490 including GST, plus Google Business Profile setup.",
+      "words": 701,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-toronto/",
+      "title": "Web Design Toronto | Small Business Websites & SEO | pixelle",
+      "description": "Custom websites and SEO for Toronto small businesses, built by an Australian studio over video call. Fixed prices from $490 AUD and a live preview before launch.",
+      "words": 695,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-townsville/",
+      "title": "Web Design Townsville | Small Business Websites & SEO | pixelle",
+      "description": "Web design and local SEO for Townsville small businesses. Fast, custom websites from $490 including GST, plus Google Business Profile setup.",
+      "words": 684,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-vancouver/",
+      "title": "Web Design Vancouver | Small Business Websites & SEO | pixelle",
+      "description": "Custom websites and SEO for Vancouver small businesses, built by an Australian studio over video call. Fixed prices from $490 AUD and a live preview before launch.",
+      "words": 685,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-wellington/",
+      "title": "Web Design Wellington | Small Business Websites & SEO | pixelle",
+      "description": "Web design and SEO for Wellington small businesses from an Australian studio. Fast, custom websites with fixed prices from $490 AUD, run over video call.",
+      "words": 722,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-wollongong/",
+      "title": "Web Design Wollongong & Illawarra | Websites & SEO | pixelle",
+      "description": "Web design and SEO for Wollongong and Illawarra small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile.",
+      "words": 687,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design-worldwide/",
+      "title": "Web Design for Businesses Worldwide | Australian Web Designers | pixelle",
+      "description": "Custom websites and SEO for businesses worldwide from an Australian studio. New Zealand, the UK, the US and beyond. Fixed prices from $490 AUD.",
+      "words": 691,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/web-design/",
+      "title": "Website Design for Small Businesses in Australia | pixelle",
+      "description": "Custom, fast, mobile-first websites for Australian small businesses. Fixed prices from $490 including GST. Based on the Gold Coast, working Australia-wide.",
+      "words": 758,
+      "schema": [
+        "Service",
+        "BreadcrumbList",
+        "FAQPage",
+        "WebPage"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/blog/",
+      "title": "Blog: Website and Marketing Tips for Small Businesses | pixelle",
+      "description": "Plain-English tips from Pixelle on websites, local SEO, Google Business Profile, social media and ads for small businesses.",
+      "words": 242,
+      "schema": [
+        "Blog",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/blog/5-things-every-small-business-website-needs/",
+      "title": "5 things every small business website needs to win customers | pixelle",
+      "description": "A fast, mobile-friendly site that clearly says what you do, makes contact easy and links to Google Business Profile. Here is what to check first.",
+      "words": 688,
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "https://pixelle.au/blog/how-to-get-more-google-reviews-for-your-small-business/",
+      "title": "How to get more Google reviews for your small business | pixelle",
+      "description": "Simple, rule-friendly ways for Aussie small businesses to get more Google reviews: find your review link, ask at the right time and reply well.",
+      "words": 1300,
+      "schema": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "url": "https://pixelle.au/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "67 chars: Web Design Gold Coast | Websites, SEO & Digital Marketing | Pixelle"
+    },
+    {
+      "url": "https://pixelle.au/locations/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "66 chars: Web Design Locations | Gold Coast, Australia & Worldwide | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/locations/",
+      "severity": "low",
+      "type": "faq_without_schema",
+      "detail": "1 question headings"
+    },
+    {
+      "url": "https://pixelle.au/web-design-adelaide/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "67 chars: Web Design Adelaide | Small Business Websites & Local SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-adelaide/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "169 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-auckland/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "61 chars: Web Design Auckland | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-ballarat/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "61 chars: Web Design Ballarat | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-brisbane/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "65 chars: Web Design Brisbane | Websites & SEO for Small Business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-brisbane/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "161 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-cairns/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Web Design Cairns | Tourism & Small Business Websites | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-canberra/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "61 chars: Web Design Canberra | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-central-coast/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "70 chars: Web Design Central Coast NSW | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-christchurch/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "65 chars: Web Design Christchurch | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-darwin/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "62 chars: Web Design Darwin | Small Business Websites & SEO NT | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-hobart/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "68 chars: Web Design Hobart | Small Business Websites & SEO Tasmania | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-ipswich/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "70 chars: Web Design Ipswich | Websites & Local SEO for Small Business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-launceston/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Web Design Launceston | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-logan/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "64 chars: Web Design Logan | Small Business Websites & Local SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-london/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Web Design London | Websites & SEO for Small Business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-mackay/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "65 chars: Web Design Mackay | Small Business Websites & Local SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-melbourne/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "62 chars: Web Design Melbourne | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-melbourne/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "162 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-new-york/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "61 chars: Web Design New York | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-new-york/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "162 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-newcastle/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "66 chars: Web Design Newcastle NSW | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-paris/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "64 chars: Web Design Paris | English Websites & SEO for Business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-perth/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "67 chars: Web Design Perth | Affordable Websites for Small Business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-sunshine-coast/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "67 chars: Web Design Sunshine Coast | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-sydney/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "64 chars: Web Design Sydney | Affordable Small Business Websites | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-toowoomba/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "62 chars: Web Design Toowoomba | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-toronto/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "161 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-townsville/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Web Design Townsville | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-vancouver/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "62 chars: Web Design Vancouver | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-vancouver/",
+      "severity": "low",
+      "type": "meta_description_length",
+      "detail": "163 chars"
+    },
+    {
+      "url": "https://pixelle.au/web-design-wellington/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Web Design Wellington | Small Business Websites & SEO | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/web-design-worldwide/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "72 chars: Web Design for Businesses Worldwide | Australian Web Designers | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/blog/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "63 chars: Blog: Website and Marketing Tips for Small Businesses | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/blog/",
+      "severity": "medium",
+      "type": "thin_content",
+      "detail": "242 words"
+    },
+    {
+      "url": "https://pixelle.au/blog/",
+      "severity": "info",
+      "type": "no_answer_blocks",
+      "detail": "no question-style headings for AI answers"
+    },
+    {
+      "url": "https://pixelle.au/blog/5-things-every-small-business-website-needs/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "70 chars: 5 things every small business website needs to win customers | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/blog/5-things-every-small-business-website-needs/",
+      "severity": "info",
+      "type": "no_answer_blocks",
+      "detail": "no question-style headings for AI answers"
+    },
+    {
+      "url": "https://pixelle.au/blog/how-to-get-more-google-reviews-for-your-small-business/",
+      "severity": "low",
+      "type": "title_length",
+      "detail": "64 chars: How to get more Google reviews for your small business | pixelle"
+    },
+    {
+      "url": "https://pixelle.au/blog/how-to-get-more-google-reviews-for-your-small-business/",
+      "severity": "info",
+      "type": "no_answer_blocks",
+      "detail": "no question-style headings for AI answers"
+    }
+  ]
+}
