@@ -5,19 +5,23 @@ write a plain-English summary of the week.
 
 ## 1. Google rankings
 
-- Pull Search Console data through the **Windsor.ai** connector (connector id
-  `searchconsole`, site `sc-domain:pixelle.au` or `https://pixelle.au/`):
-  1. `get_connectors` to confirm a `searchconsole` account is connected.
-  2. `get_fields` for `searchconsole` to get the exact field ids for query,
-     page, date, clicks, impressions, CTR and position (never guess them).
-  3. `get_data` twice, for the last 7 days and the 7 days before, broken down
-     by query and page. Save both as `reports/gsc-<date>.json`.
+- Pull Search Console data through the **Supermetrics** connector (data
+  source `GW`, Google Search Console; the site is pixelle.au):
+  1. `data_source_discovery(ds_id="GW")` to confirm it is authenticated. If it
+     isn't, say so in the report and use the fallback below.
+  2. `accounts_discovery(ds_id="GW")` to get the pixelle.au site id.
+  3. `field_discovery(ds_id="GW")` for the exact field ids for query, page,
+     date, clicks, impressions, CTR and position (never guess them).
+  4. `data_query` for `last_7_days` broken down by query and by page, with
+     `compare_type="prev_range"`, then `get_async_query_results` until done.
+     Pass `brand_keywords: "pixelle"` in settings. Save the rows as
+     `reports/gsc-<date>.json`.
   Search Console data lags 2–3 days; say so in the report.
-- If Windsor.ai also has `google_my_business` connected, pull the profile's
-  searches, views, calls, website clicks and new reviews for the same weeks
-  and include them in the report. Never reply to reviews or edit the profile
-  from a scheduled run.
-- If Windsor.ai or its Search Console account isn't available, for each `target_keywords` entry, run a web search for the keyword
+- If Supermetrics also has Google Business Profile (data source `GMB`)
+  authenticated, pull the location's searches, views, calls, direction
+  requests, website clicks and reviews for the same weeks and include them.
+  Never reply to reviews or post to the profile from a scheduled run.
+- If Supermetrics or its Search Console source isn't available, for each `target_keywords` entry, run a web search for the keyword
   (Australian results) and note whether pixelle.au appears and roughly where,
   and who ranks above. Mark these positions as "spot check", not exact.
 - Save `reports/rankings-<date>.json` with keyword, page, position (or null),
