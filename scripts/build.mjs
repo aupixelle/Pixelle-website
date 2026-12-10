@@ -221,6 +221,32 @@ function faqSchema(body = '', url) {
   return [{ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 }
 
+// Topic clusters: posts that share a "cluster" name form one guide. The post
+// marked "pillar" is the hub; every other post in the cluster is a spoke. The
+// build links them all to each other, so a new spoke only needs the cluster set.
+function clusterOf(p, posts) {
+  if (!p.cluster) return null;
+  const key = String(p.cluster).trim().toLowerCase();
+  const members = posts.filter((x) => x.cluster && String(x.cluster).trim().toLowerCase() === key);
+  const pillar = members.find((x) => x.pillar) || null;
+  // Spokes in reading order: oldest first, so the guide reads like a series.
+  const spokes = members.filter((x) => x !== pillar).sort((a, b) => isoDate(a.date).localeCompare(isoDate(b.date)) || a.title.localeCompare(b.title));
+  return { pillar, spokes };
+}
+
+function guideNav(p, c) {
+  if (!c || !c.pillar) return '';
+  const li = (x) =>
+    x === p
+      ? `<li aria-current="page"><b>${esc(plain(x.title))}</b></li>`
+      : `<li><a href="/blog/${x.slug}/">${esc(plain(x.title))}</a>${x.description ? `<span>${esc(plain(x.description))}</span>` : ''}</li>`;
+  if (p === c.pillar) {
+    if (!c.spokes.length) return '';
+    return `<nav class="bguide" aria-label="Articles in this guide"><h2>Every article in <em>this guide.</em></h2><ol>${c.spokes.map(li).join('')}</ol></nav>`;
+  }
+  return `<nav class="bguide" aria-label="More in this guide"><h2>More in <em>this guide.</em></h2><p>This article is part of <a href="/blog/${c.pillar.slug}/">${esc(plain(c.pillar.title))}</a>.</p><ol>${c.spokes.map(li).join('')}</ol></nav>`;
+}
+
 function buildBlog() {
   const tpl = read(path.join(PUB, 'seo', 'index.html'));
   const ctaMatch = tpl.match(/<div class="ctab">[\s\S]*?<\/div>\s*<\/div>\s*(?=<\/main>)/);
@@ -232,6 +258,10 @@ function buildBlog() {
   const listHtml = posts.length
     ? `<div class="bgrid">${posts.map(card).join('')}</div>`
     : `<p class="prose">New articles are on the way. In the meantime, <a href="/#contact">ask us anything</a>.</p>`;
+  const pillars = posts.filter((p) => p.pillar && p.cluster);
+  const startHere = pillars.length
+    ? `<div class="bstart"><span class="lbl">Start here</span>${pillars.map((p) => `<a href="/blog/${p.slug}/"><b>${esc(plain(p.title))}</b><span>${esc(plain(p.description))}</span></a>`).join('')}</div>`
+    : '';
   const indexMain = `<section class="shero bhero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
@@ -240,7 +270,7 @@ function buildBlog() {
     <p class="lede">Plain-English advice on websites, SEO, Google Business Profile, social media and ads for small businesses.</p>
   </div>
 </section>
-<section class="band"><div class="wrap">${listHtml}</div></section>
+<section class="band"><div class="wrap">${startHere}${listHtml}</div></section>
 <section class="band tint"><div class="wrap prose">
   <span class="lbl">About this blog</span>
   <h2>Straight answers for <em>small business owners.</em></h2>
@@ -288,17 +318,21 @@ ${cta}`;
       .replace(/<img(?![^>]*\bloading=)/g, '<img loading="lazy"')
       .replace(/<script[\s\S]*?<\/script>/gi, '');
     const cover = p.image ? `<img class="bcover" src="${esc(p.image)}" alt="${esc(p.image_alt || '')}" width="1200" height="675">` : '';
-    const more = posts.filter((x) => x !== p).slice(0, 3);
+    const c = clusterOf(p, posts);
+    const inGuide = c ? new Set([c.pillar, ...c.spokes]) : new Set();
+    const more = posts.filter((x) => x !== p && !inGuide.has(x)).concat(posts.filter((x) => x !== p && inGuide.has(x))).slice(0, 3);
+    const partOf = c && c.pillar && c.pillar !== p ? `<p class="bseries">Part of <a href="/blog/${c.pillar.slug}/">${esc(plain(c.pillar.title))}</a></p>` : '';
+    const lede = p.answer || p.description;
     const main = `<section class="shero bhero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / ${esc(plain(p.title))}</nav>
     <span class="lbl">Blog</span>
     <h1>${esc(plain(p.title))}</h1>
-    ${p.description ? `<p class="lede">${esc(plain(p.description))}</p>` : ''}
+    ${lede ? `<p class="lede${p.answer ? ' answer' : ''}">${esc(plain(lede))}</p>` : ''}
     <p class="bdate">Published <time datetime="${isoDate(p.date)}">${fmtDate(p.date)}</time> by Pixelle</p>
   </div>
 </section>
-<section class="band"><div class="wrap"><article class="post">${cover}${body}</article></div></section>
+<section class="band"><div class="wrap"><article class="post">${partOf}${cover}${body}${guideNav(p, c)}</article></div></section>
 ${more.length ? `<section class="band tint"><div class="wrap"><span class="lbl">Keep reading</span><h2>More from <em>the blog.</em></h2><div class="bgrid">${more.map(card).join('')}</div></div></section>` : ''}
 ${cta}`;
     write(
@@ -313,7 +347,7 @@ ${cta}`;
           '@context': 'https://schema.org',
           '@graph': [
             {
-              '@type': 'BlogPosting',
+              '@type': p.pillar && c ? 'Article' : 'BlogPosting',
               '@id': url + '#article',
               headline: plain(p.title),
               description: plain(p.description),
@@ -324,7 +358,9 @@ ${cta}`;
               mainEntityOfPage: url,
               author: { '@type': 'Organization', name: 'Pixelle', url: `${SITE}/` },
               publisher: { '@id': `${SITE}/#organization` },
-              isPartOf: { '@id': blogUrl + '#blog' },
+              isPartOf: c && c.pillar && c.pillar !== p ? [{ '@id': blogUrl + '#blog' }, { '@id': `${blogUrl}${c.pillar.slug}/#article` }] : { '@id': blogUrl + '#blog' },
+              ...(c && c.pillar === p && c.spokes.length ? { hasPart: c.spokes.map((x) => ({ '@type': 'BlogPosting', '@id': `${blogUrl}${x.slug}/#article`, headline: plain(x.title), url: `${blogUrl}${x.slug}/` })) } : {}),
+              ...(p.answer ? { abstract: plain(p.answer) } : {}),
             },
             breadcrumb(url, [['Home', `${SITE}/`], ['Blog', blogUrl], [plain(p.title), url]]),
             ...faqSchema(p.body, url),
