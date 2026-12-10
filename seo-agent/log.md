@@ -2,6 +2,18 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-11 · Gold Coast push
+- **Fired by:** Sid asked to fix the open gaps (no Gold Coast rankings, thin
+  blog index, no citations or link plan).
+- **Changed:** homepage H1 now says "Gold Coast"; new "Web design across the
+  Gold Coast" section with suburbs and internal links; new FAQ on meeting Gold
+  Coast clients; Business Profile linked in schema (`sameAs`, `hasMap`); blog
+  index intro; first Gold Coast post ("How much does a website cost on the Gold
+  Coast?"); blog "Quick answers" now become FAQPage schema; local listings and
+  backlink plan in `local-citations.md`.
+- **Result:** audit 5 → 4 findings (all low/info). Rankings to re-check in the
+  weekly reports.
+
 ## 2026-12-10 · Audit and fix (daily, PR #3)
 - **Fired by:** daily schedule (run on demand).
 - **Changed:** titles on 32 pages, meta descriptions on 6 location pages, blog

@@ -200,8 +200,13 @@
   </url>
   <url>
     <loc>https://pixelle.au/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pixelle.au/blog/how-much-does-a-website-cost-on-the-gold-coast/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pixelle.au/blog/5-things-every-small-business-website-needs/</loc>
