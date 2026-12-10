@@ -1,6 +1,6 @@
 {
   "hero": {
-    "label": "Web design and digital marketing · Gold Coast",
+    "label": "Web design and digital marketing · Gold Coast, QLD",
     "heading_line_1": "We build",
     "heading_line_2": "websites that",
     "heading_highlight": "get found.",
@@ -19,9 +19,7 @@
         "Basic SEO setup",
         "Live in about 1 week"
       ],
-      "popular": false,
-      "badge": "",
-      "button": ""
+      "popular": false
     },
     {
       "name": "Business",
@@ -35,9 +33,7 @@
         "Google Business Profile setup",
         "Live in about 2 weeks"
       ],
-      "popular": true,
-      "badge": "",
-      "button": ""
+      "popular": true
     },
     {
       "name": "Growth",
@@ -51,9 +47,7 @@
         "Google Business Profile setup",
         "Live in about 3 weeks"
       ],
-      "popular": false,
-      "badge": "",
-      "button": ""
+      "popular": false
     }
   ],
   "pricing_monthly": [
@@ -67,9 +61,7 @@
         "Backups",
         "Small edits each month"
       ],
-      "popular": false,
-      "badge": "",
-      "button": ""
+      "popular": false
     },
     {
       "name": "Local SEO",
@@ -81,9 +73,7 @@
         "Google Business posts",
         "Monthly report"
       ],
-      "popular": true,
-      "badge": "",
-      "button": ""
+      "popular": true
     },
     {
       "name": "Social media",
@@ -95,9 +85,7 @@
         "Captions and scheduling",
         "Google or Meta ads from $390/month"
       ],
-      "popular": false,
-      "badge": "",
-      "button": ""
+      "popular": false
     }
   ],
   "pricing_yearly": [
@@ -112,7 +100,6 @@
         "Other extensions priced on request"
       ],
       "popular": false,
-      "badge": "",
       "button": "Add this"
     },
     {
@@ -126,7 +113,6 @@
         "Uptime monitoring"
       ],
       "popular": false,
-      "badge": "",
       "button": "Add this"
     },
     {
@@ -140,7 +126,6 @@
         "Setup included"
       ],
       "popular": false,
-      "badge": "",
       "button": "Add this"
     },
     {
