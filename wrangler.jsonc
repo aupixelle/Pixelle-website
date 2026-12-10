@@ -1,6 +1,10 @@
 {
-  "name": "pixelle-site",
+  "name": "pixelle-website",
   "compatibility_date": "2026-12-01",
+  // Before each deploy, write the CMS content (content/) into the HTML pages.
+  "build": {
+    "command": "node scripts/build.mjs"
+  },
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",

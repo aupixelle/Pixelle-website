@@ -1,0 +1,40 @@
+# When content is edited in the CMS, write it into the HTML pages and save them
+# back to the repository. This keeps the site up to date whichever Cloudflare
+# setup (Pages or Workers) publishes it. The build is safe to run repeatedly.
+name: Build CMS content
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/build.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-content
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - name: Save the updated pages
+        run: |
+          git add -A public
+          if git diff --cached --quiet; then
+            echo "Pages already up to date."
+            exit 0
+          fi
+          git config user.name "Pixelle site builder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update pages from CMS content"
+          git push
