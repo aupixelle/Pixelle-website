@@ -36,3 +36,11 @@ Newest first. One entry per run: date, job, what fired it, what changed, result.
   over 160 characters, the blog index is thin (242 words), and `/locations/` has
   a question heading without FAQ schema. Report: `reports/audit-2026-12-10.md`.
 - **Changed:** nothing on the site yet. The first daily run will pick these up.
+
+## 2026-12-11 · Entity and AI-visibility signals (PR)
+
+- Trigger: Google's AI answer said pixelle.au had no verified website or indexed presence and mixed it up with Pixelle Design (Brisbane).
+- Added /about/ (AboutPage schema, business details, "not to be confused with" section), footer About link on every page, `disambiguatingDescription` on the business and organization schema, address (locality only) on the Organization, llms.txt "Which Pixelle is this?" section, sitemap entry.
+- Street address stays hidden (Sid confirmed). ABN not on record yet: slot left on /about/ and in local-citations.md.
+- Search Console: impressions on at least 16 URLs in the last 28 days, so the site is indexed; the AI answer is out of date.
+- Local audit after build: no new issues (expected noindex on 28 city pages).
