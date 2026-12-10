@@ -27,3 +27,15 @@ Cloudflare can block bots before they ever read robots.txt. Keep these settings:
 
 The weekly report checks https://pixelle.au/robots.txt for a "Cloudflare Managed" block
 and AI Crawl Control for blocked AI bots, and flags either.
+
+## Technical foundations check (2026-12-11)
+
+- **Redirects:** http to https already redirected. Added a Cloudflare Redirect Rule
+  (Rules > Redirect Rules): `https://www.*` 301 to `https://${1}`, keeping the query
+  string, so www.pixelle.au no longer serves a duplicate copy of the site. Hidden city
+  pages are noindex, not moved, so they need no redirect. No URLs have moved.
+- **Sitemap:** every indexable page is in `sitemap.xml` and nothing noindex is in it.
+- **PageSpeed mobile (home):** Performance 79, Accessibility 94, Best Practices 100,
+  SEO 100. LCP 1.2 s and CLS 0 pass. Total Blocking Time 880 ms was the weak spot
+  (3D hero script and render-blocking fonts); PR 8 defers both. Re-test after merge.
+- **Clean HTML:** all pages are static HTML; text does not depend on JavaScript.
