@@ -44,3 +44,10 @@ Newest first. One entry per run: date, job, what fired it, what changed, result.
 - Street address stays hidden (Sid confirmed). ABN not on record yet: slot left on /about/ and in local-citations.md.
 - Search Console: impressions on at least 16 URLs in the last 28 days, so the site is indexed; the AI answer is out of date.
 - Local audit after build: no new issues (expected noindex on 28 city pages).
+
+## 2026-12-11 · AI crawler management and technical check (PR 8)
+
+- Cloudflare AI Crawl Control: AI bot access set to Allow for Search, Agents and Training (Sid chose "allow training"). This unblocked ChatGPT-User, Claude-User, Perplexity-User, DuckAssistBot and others, and removed Cloudflare's managed robots.txt block. Verified live robots.txt.
+- Cloudflare Redirect Rule: www to apex 301 (query string kept). Verified.
+- PR 8: per-bot robots.txt, content signals, llms.txt note, policy in ai-crawlers.md, non-blocking fonts and deferred 3D script for mobile TBT.
+- PageSpeed mobile before: 79 / 94 / 100 / 100, TBT 880 ms.
