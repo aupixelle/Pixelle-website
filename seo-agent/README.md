@@ -33,8 +33,10 @@ Or ask Claude Code: "Run the SEO agent's blog-post playbook."
 
 ## Making it stronger
 
-- **Google Search Console**: connect it so rankings come from real clicks and
-  impressions instead of spot-check searches.
+- **Google Search Console via Windsor.ai**: the weekly run reads real clicks,
+  impressions and positions from the Windsor.ai `searchconsole` connector, and
+  Google Business Profile stats from `google_my_business` when connected. If
+  neither is connected it falls back to spot-check searches.
 - **Reviews and real projects**: the weekly report lists things only you can do;
   these move local rankings more than on-page tweaks.
 
