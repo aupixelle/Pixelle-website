@@ -29,6 +29,9 @@ creates them; the agent tracks progress here.
   work across the Gold Coast, Brisbane, Logan and Ipswich, and Australia-wide
   online.
 - **Logo:** https://pixelle.au/icon-512.png
+- **Street address:** never publish it. Sid has confirmed it stays hidden (2026-12-11).
+- **ABN:** not yet provided. Add it here, on /about/ and in the schema (`taxID`) once Sid confirms it.
+- **About page (use as the "more info" link where a directory allows one):** https://pixelle.au/about/
 
 ## Priority 1: the big platforms (do these first)
 

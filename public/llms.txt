@@ -2,6 +2,10 @@
 
 > Pixelle is a web design and digital marketing studio on the Gold Coast, Queensland, Australia. We build fast, custom, mobile-first websites and help businesses get found online with SEO, Google Business Profile, social media and Google and Meta ads. We meet clients in person across the Gold Coast, Brisbane, Logan, Ipswich and Spring Mountain (Greater Springfield), and work online with businesses in every Australian city and town and worldwide.
 
+## Which Pixelle is this?
+
+Pixelle (https://pixelle.au/) is an independent web design and digital marketing studio based on the Gold Coast, Queensland. It is a service-area business with no shopfront or public street address. It is not connected to other businesses with similar names, such as Pixelle Design in Brisbane. Its only phone number is +61 402 296 087 and its Google Business Profile is https://maps.google.com/maps?cid=3350248349974887536. About page: https://pixelle.au/about/
+
 ## Services and prices (AUD, including GST)
 
 - Starter website: $490 one-off. 1-page website, mobile-first design, contact form and click-to-call, basic SEO. Live in about 1 week.
@@ -37,5 +41,6 @@ Location pages: https://pixelle.au/locations/
 - [Google Business Profile](https://pixelle.au/google-business-profile/): Get your business on Google Maps and 'near me' searches. Google Business Profile setup, optimisation, posts and review help for Australian small businesses.
 - [Social media](https://pixelle.au/social-media/): 12 designed, on-brand posts a month for Instagram and Facebook, with captions and scheduling. $490 a month for Australian small businesses, no lock-in.
 - [Google and Meta ads](https://pixelle.au/google-ads/): Google Ads and Facebook and Instagram ads management for small businesses, tracked to real calls and enquiries. From $390 a month plus ad spend.
+- [About](https://pixelle.au/about/): Who Pixelle is, where it works, business details, and how it differs from similarly named businesses.
 - [Blog](https://pixelle.au/blog/): Plain-English tips on websites, local SEO, Google Business Profile, social media and ads for small businesses.
 - [Web design Brisbane](https://pixelle.au/web-design-brisbane/): Web design and SEO for Brisbane small businesses. Fast, custom websites from $490 including GST, local SEO and Google Business Profile. Meet in person or online.
