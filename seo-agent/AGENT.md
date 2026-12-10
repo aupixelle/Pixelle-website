@@ -51,6 +51,9 @@ cadence. Read it first on every run.
    extracted copy, or by re-running the audit.
 5. **One page, one keyword.** Don't make two pages compete for the same keyword
    (see `target_keywords`). Location pages target their own city.
+   Only the Brisbane, Logan, Ipswich and Spring Mountain location pages are
+   indexed; the other city pages are `noindex` (decided 2026-12-11). Don't add
+   new city pages or re-index old ones without Sid's OK.
 6. **Log everything.** Append one entry per run to `seo-agent/log.md` (newest
    first): date, job, what fired it, what you changed (files), and the result.
    Save machine output in `seo-agent/reports/`.
