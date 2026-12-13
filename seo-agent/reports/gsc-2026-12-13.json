@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-13",
+  "source": "Search Console via Windsor.ai, sc-domain:pixelle.au, query x page",
+  "note": "Search Console lags 2-3 days. Summary of the pull; full rows are in Search Console / Windsor.ai.",
+  "weeks": {
+    "2026-12-06..2026-12-12": {
+      "clicks": 7,
+      "impressions_approx": 610,
+      "query_page_rows": 160
+    },
+    "2026-11-29..2026-12-05": {
+      "clicks": 9,
+      "impressions_approx": 261,
+      "query_page_rows": 79
+    }
+  },
+  "brand": {
+    "pixelle -> /": {
+      "this_week": {
+        "clicks": 4,
+        "impressions": 25,
+        "position": 2.5
+      },
+      "last_week": {
+        "clicks": 6,
+        "impressions": 22,
+        "position": 4.9
+      }
+    },
+    "pixelle -> /?utm (GBP)": {
+      "this_week": {
+        "clicks": 1,
+        "impressions": 22,
+        "position": 3.7
+      },
+      "last_week": {
+        "clicks": 2,
+        "impressions": 12,
+        "position": 6.7
+      }
+    }
+  },
+  "non_brand_with_clicks": {
+    "web design near me -> /?utm (GBP)": {
+      "this_week": {
+        "clicks": 2,
+        "impressions": 4,
+        "position": 21.5
+      },
+      "last_week": {
+        "clicks": 1,
+        "impressions": 4,
+        "position": 14.3
+      }
+    },
+    "seo near me -> /?utm (GBP)": {
+      "this_week": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 9
+      },
+      "last_week": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 11
+      }
+    }
+  },
+  "target_area_queries_this_week": {
+    "local seo brisbane -> /seo/": {
+      "impressions": 9,
+      "position": 42.9,
+      "last_week": null
+    },
+    "search engine optimisation ipswich -> /seo/": {
+      "impressions": 5,
+      "position": 82.8,
+      "last_week": null
+    },
+    "ipswich seo -> /seo/": {
+      "impressions": 1,
+      "position": 88,
+      "last_week_position": 73.3
+    },
+    "google business management gold coast -> /google-business-profile/": {
+      "impressions": 1,
+      "position": 77,
+      "last_week": null
+    },
+    "google ads management ipswich -> /google-ads/": {
+      "impressions": 2,
+      "position": 84.5,
+      "last_week": null
+    },
+    "web design brisbane -> /web-design-brisbane/": {
+      "impressions": 1,
+      "position": 90,
+      "last_week": null
+    }
+  },
+  "noindexed_city_pages_still_showing_this_week": {
+    "/web-design-townsville/": "about 210 impressions, positions 39-92",
+    "/web-design-central-coast/": "about 80 impressions",
+    "/web-design-perth/": "about 90 impressions; wordpress web design perth at 16.8",
+    "/web-design-bendigo/, -ballarat/, -mackay/, -launceston/, -christchurch/, -melbourne/, -adelaide/, -sydney/": "small numbers"
+  }
+}

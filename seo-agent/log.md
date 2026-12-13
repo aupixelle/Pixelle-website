@@ -2,6 +2,13 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-13 · Rankings, AI visibility and weekly report
+- **Fired by:** weekly schedule.
+- **Google:** Search Console 6-12 Dec: 7 clicks, about 610 impressions (last week 9 / about 261). Brand "pixelle" up to position 2.5. No impressions yet for Gold Coast, Logan, Ipswich or Springfield target keywords. Noindexed city pages still showing until Google recrawls.
+- **AI answers:** Pixelle named in 0 of 8 (web-search method, no API key). Competitors added to `site.yaml`.
+- **Re-optimised:** nothing (no keyword ranked last week, so nothing dropped).
+- **Changed:** `site.yaml` (competitors), reports `weekly-`, `rankings-`, `gsc-`, `ai-visibility-2026-12-13`.
+
 ## 2026-12-11 · Gold Coast push
 - **Fired by:** Sid asked to fix the open gaps (no Gold Coast rankings, thin
   blog index, no citations or link plan).
