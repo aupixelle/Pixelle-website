@@ -2,6 +2,17 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-11 · Audit and fix (daily)
+- **Fired by:** daily schedule.
+- **Audit (local build, 47 pages):** 33 findings. 28 are the expected `noindex`
+  on out-of-area city pages (decided 2026-12-11). One new: `/about/` has a
+  question heading ("Looking for a different Pixelle?") without FAQ schema. The
+  rest carried over (`/locations/` false positive, 3 info). Sitemap, `llms.txt`
+  and blog pages all in sync. Live site not reachable from the run environment.
+- **Changed:** `public/about/index.html` (FAQPage schema from the visible Q&A).
+  Reports: `reports/audit-2026-12-11-before.*`, `reports/audit-2026-12-11.*`.
+- **Result:** 33 → 32 findings, no new issues.
+
 ## 2026-12-11 · Gold Coast push
 - **Fired by:** Sid asked to fix the open gaps (no Gold Coast rankings, thin
   blog index, no citations or link plan).
