@@ -73,3 +73,9 @@ Newest first. One entry per run: date, job, what fired it, what changed, result.
 - Cloudflare Redirect Rule: www to apex 301 (query string kept). Verified.
 - PR 8: per-bot robots.txt, content signals, llms.txt note, policy in ai-crawlers.md, non-blocking fonts and deferred 3D script for mobile TBT.
 - PageSpeed mobile before: 79 / 94 / 100 / 100, TBT 880 ms.
+
+## 2026-12-14 · Blog post (PR 12)
+
+- Fired by: weekly blog post routine.
+- Added "What to put on a small business homepage" (next queued spoke in small-business-websites), a link from the pillar, site.yaml status, llms.txt entry and regenerated blog pages.
+- Build OK; local audit shows no findings on the new page.
