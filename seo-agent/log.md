@@ -2,6 +2,17 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-15 · Blog post (weekly)
+- **Fired by:** weekly blog post routine.
+- **Topic:** "Do I need a website if I have a Facebook page?", the next queued spoke in
+  `small-business-websites` (the homepage spoke is already waiting in PR 12, so this run skipped it).
+- **Changed:** `content/blog/do-i-need-a-website-if-i-have-a-facebook-page.json` (new, dated
+  2026-12-16), one linking sentence in the pillar's Facebook section, `site.yaml` status,
+  `public/llms.txt` guide entry, regenerated blog pages and sitemap.
+  Report: `reports/audit-2026-12-15-blog.*`.
+- **Result:** build OK; local audit 48 pages, 32 findings, all carried over (28 expected
+  `noindex`), none on the new page.
+
 ## 2026-12-11 · Audit and fix (daily)
 - **Fired by:** daily schedule.
 - **Audit (local build, 47 pages):** 33 findings. 28 are the expected `noindex`
