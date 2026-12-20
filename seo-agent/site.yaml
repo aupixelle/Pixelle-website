@@ -51,7 +51,14 @@ ai_questions:
 ai_location: {city: Gold Coast, region: Queensland, country: AU, timezone: Australia/Brisbane}
 
 # Leave empty to let the agent fill this from the businesses AI answers name.
-competitors: []
+competitors:              # filled 2026-12-13 from businesses named in 2+ AI-style answers
+  - {name: WP Creative, domain: wpcreative.com.au}
+  - {name: Titan Blue, domain: titanblue.com.au}
+  - {name: Media Booth, domain: mediabooth.com.au}
+  - {name: Thrive Web, domain: thriveweb.com.au}
+  - {name: RB, domain: rb.com.au}
+  - {name: MyWork, domain: mywork.com.au}
+  - {name: Marketeam, domain: marketeam.com.au}   # added 2026-12-20
 
 blog:
   posts_per_week: 1
