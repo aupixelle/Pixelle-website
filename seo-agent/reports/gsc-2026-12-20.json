@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-20",
+  "source": "Search Console via Windsor.ai, sc-domain:pixelle.au",
+  "note": "Search Console lags 2-3 days; 19 Dec had no data yet, so this week is 6 days. Site totals include anonymised queries, so they are higher than the sum of query rows. Last week's totals were revised upward by Google since the 2026-12-13 report.",
+  "site_totals": {
+    "2026-12-13..2026-12-18": {
+      "clicks": 7,
+      "impressions": 496
+    },
+    "2026-12-06..2026-12-12": {
+      "clicks": 9,
+      "impressions": 780
+    }
+  },
+  "query_page_rows": {
+    "this_week": 105,
+    "last_week": 173
+  },
+  "brand": {
+    "pixelle -> /": {
+      "this_week": {
+        "clicks": 3,
+        "impressions": 13,
+        "position": 2.8
+      },
+      "last_week": {
+        "clicks": 4,
+        "impressions": 25,
+        "position": 2.5
+      }
+    },
+    "pixelle -> /?utm (GBP)": {
+      "this_week": {
+        "clicks": 1,
+        "impressions": 12,
+        "position": 3.1
+      },
+      "last_week": {
+        "clicks": 1,
+        "impressions": 22,
+        "position": 3.7
+      }
+    }
+  },
+  "non_brand_near_me": {
+    "web design near me -> /?utm (GBP)": {
+      "this_week": {
+        "impressions": 2,
+        "position": 14.5
+      },
+      "last_week": {
+        "clicks": 2,
+        "impressions": 5,
+        "position": 20.2
+      }
+    },
+    "seo near me -> /?utm (GBP)": {
+      "this_week": null,
+      "last_week": {
+        "impressions": 2,
+        "position": 9
+      }
+    }
+  },
+  "target_area_queries": {
+    "local seo brisbane -> /seo/": {
+      "this_week": {
+        "impressions": 2,
+        "position": 29.5
+      },
+      "last_week": {
+        "impressions": 11,
+        "position": 43.4
+      }
+    },
+    "web design logan -> /web-design-logan/": {
+      "this_week": {
+        "impressions": 1,
+        "position": 43
+      },
+      "last_week": null
+    },
+    "google business profile agency gold coast -> /google-business-profile/": {
+      "this_week": {
+        "impressions": 2,
+        "position": 55
+      },
+      "last_week": null
+    },
+    "google business management gold coast -> /google-business-profile/": {
+      "this_week": null,
+      "last_week": {
+        "impressions": 1,
+        "position": 77
+      }
+    },
+    "search engine optimisation ipswich -> /seo/": {
+      "this_week": {
+        "impressions": 6,
+        "position": 85.2
+      },
+      "last_week": {
+        "impressions": 5,
+        "position": 82.8
+      }
+    },
+    "search engine marketing ipswich -> /seo/": {
+      "this_week": {
+        "impressions": 9,
+        "position": 91.2
+      },
+      "last_week": {
+        "impressions": 3,
+        "position": 89.7
+      }
+    },
+    "web design brisbane -> /web-design-brisbane/": {
+      "this_week": null,
+      "last_week": {
+        "impressions": 1,
+        "position": 90
+      }
+    }
+  },
+  "blog_queries_this_week": {
+    "how to get more google reviews (and variants) -> reviews post": "about 14 impressions, positions 81-95",
+    "what does a good small business website need -> 5-things post": "1 impression at 70"
+  },
+  "noindexed_city_pages": {
+    "/web-design-townsville/": "gone (about 210 impressions last week)",
+    "/web-design-perth/": "gone (about 90 last week)",
+    "/web-design-central-coast/": "still showing and up: about 260 impressions (about 190 last week), positions 46-98",
+    "/web-design-ballarat/, -bendigo/, -launceston/, -mackay/, -sydney/, -toronto/, -melbourne/": "small numbers, fading"
+  },
+  "business_profile": {
+    "2026-12-13..2026-12-19": {
+      "impressions": 15,
+      "website_clicks": 1,
+      "call_clicks": 0,
+      "direction_requests": 0,
+      "new_reviews": 1,
+      "review_total": 2,
+      "average_rating": 5
+    },
+    "2026-12-06..2026-12-12": {
+      "impressions": 17,
+      "website_clicks": 3,
+      "call_clicks": 0,
+      "direction_requests": 0
+    },
+    "search_keywords": "no rows returned for 1-19 Dec"
+  }
+}

@@ -2,6 +2,14 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-20 · Rankings, AI visibility and weekly report
+- **Fired by:** weekly schedule.
+- **Google:** Search Console 13-18 Dec: 7 clicks, about 496 impressions (6-12 Dec revised to 9 / about 780). Brand "pixelle" steady at 2.8. New: "web design logan" at 43, "google business profile agency gold coast" at 55. Still no impressions for Gold Coast target keywords. Townsville and Perth noindex pages gone; Central Coast still showing.
+- **Business Profile:** 15 impressions, 1 website click; reviews 1 → 2 (5 stars).
+- **AI answers:** Pixelle named in 0 of 8 (same as last week). Marketeam added to `competitors`.
+- **Re-optimised:** nothing (no target keyword in the top 10 last week, no lost AI mention).
+- **Changed:** `site.yaml` (competitors), reports `weekly-`, `rankings-`, `gsc-`, `ai-visibility-2026-12-20`.
+
 ## 2026-12-15 · Blog post (weekly)
 - **Fired by:** weekly blog post routine.
 - **Topic:** "Do I need a website if I have a Facebook page?", the next queued spoke in

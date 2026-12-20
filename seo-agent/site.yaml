@@ -58,6 +58,7 @@ competitors:              # filled 2026-12-13 from businesses named in 2+ AI-sty
   - {name: Thrive Web, domain: thriveweb.com.au}
   - {name: RB, domain: rb.com.au}
   - {name: MyWork, domain: mywork.com.au}
+  - {name: Marketeam, domain: marketeam.com.au}   # added 2026-12-20
 
 blog:
   posts_per_week: 1
