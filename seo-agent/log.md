@@ -2,12 +2,34 @@
 
 Newest first. One entry per run: date, job, what fired it, what changed, result.
 
+## 2026-12-15 · Blog post (weekly)
+- **Fired by:** weekly blog post routine.
+- **Topic:** "Do I need a website if I have a Facebook page?", the next queued spoke in
+  `small-business-websites` (the homepage spoke is already waiting in PR 12, so this run skipped it).
+- **Changed:** `content/blog/do-i-need-a-website-if-i-have-a-facebook-page.json` (new, dated
+  2026-12-16), one linking sentence in the pillar's Facebook section, `site.yaml` status,
+  `public/llms.txt` guide entry, regenerated blog pages and sitemap.
+  Report: `reports/audit-2026-12-15-blog.*`.
+- **Result:** build OK; local audit 48 pages, 32 findings, all carried over (28 expected
+  `noindex`), none on the new page.
+
 ## 2026-12-13 · Rankings, AI visibility and weekly report
 - **Fired by:** weekly schedule.
 - **Google:** Search Console 6-12 Dec: 7 clicks, about 610 impressions (last week 9 / about 261). Brand "pixelle" up to position 2.5. No impressions yet for Gold Coast, Logan, Ipswich or Springfield target keywords. Noindexed city pages still showing until Google recrawls.
 - **AI answers:** Pixelle named in 0 of 8 (web-search method, no API key). Competitors added to `site.yaml`.
 - **Re-optimised:** nothing (no keyword ranked last week, so nothing dropped).
 - **Changed:** `site.yaml` (competitors), reports `weekly-`, `rankings-`, `gsc-`, `ai-visibility-2026-12-13`.
+
+## 2026-12-11 · Audit and fix (daily)
+- **Fired by:** daily schedule.
+- **Audit (local build, 47 pages):** 33 findings. 28 are the expected `noindex`
+  on out-of-area city pages (decided 2026-12-11). One new: `/about/` has a
+  question heading ("Looking for a different Pixelle?") without FAQ schema. The
+  rest carried over (`/locations/` false positive, 3 info). Sitemap, `llms.txt`
+  and blog pages all in sync. Live site not reachable from the run environment.
+- **Changed:** `public/about/index.html` (FAQPage schema from the visible Q&A).
+  Reports: `reports/audit-2026-12-11-before.*`, `reports/audit-2026-12-11.*`.
+- **Result:** 33 → 32 findings, no new issues.
 
 ## 2026-12-11 · Gold Coast push
 - **Fired by:** Sid asked to fix the open gaps (no Gold Coast rankings, thin
@@ -58,3 +80,9 @@ Newest first. One entry per run: date, job, what fired it, what changed, result.
 - Cloudflare Redirect Rule: www to apex 301 (query string kept). Verified.
 - PR 8: per-bot robots.txt, content signals, llms.txt note, policy in ai-crawlers.md, non-blocking fonts and deferred 3D script for mobile TBT.
 - PageSpeed mobile before: 79 / 94 / 100 / 100, TBT 880 ms.
+
+## 2026-12-14 · Blog post (PR 12)
+
+- Fired by: weekly blog post routine.
+- Added "What to put on a small business homepage" (next queued spoke in small-business-websites), a link from the pillar, site.yaml status, llms.txt entry and regenerated blog pages.
+- Build OK; local audit shows no findings on the new page.
