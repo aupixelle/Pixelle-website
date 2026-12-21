@@ -1611,7 +1611,7 @@ h1 em,h2 em,.ctab h2 em,.fcta b em,.fhd h3 em,.shero h1 em{font-family:"Geist Mo
       </div>
       <div class="toast" id="toast" role="status" aria-live="polite"></div>
     </div>
-    <!-- CONTACT FORM: sends enquiries by email through Web3Forms (web3forms.com). The access key below is designed to be public. -->
+    <!-- CONTACT FORM: sends enquiries by email through Web3Forms (web3forms.com), and saves them in Pipedrive through /api/lead (src/worker.js). The access key below is designed to be public. -->
     <form id="cf" name="contact" method="POST" action="https://api.web3forms.com/submit" novalidate>
       <input type="hidden" name="access_key" value="0d5fb73c-72a2-4461-b295-a0ae1e71f26a">
       <input type="hidden" name="from_name" value="Pixelle website">
@@ -2128,7 +2128,7 @@ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(u
 /* Gold Coast clock */
 const clk=$('#clock');const tick=()=>{try{clk.textContent='Gold Coast, '+new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Brisbane',hour:'numeric',minute:'2-digit'}).format(new Date())}catch(e){clk.textContent='Gold Coast, Queensland'}};tick();setInterval(tick,20000);
 
-/* form: sends enquiries by email through Web3Forms; falls back to the visitor's email app if the service can't be reached */
+/* form: sends enquiries by email through Web3Forms and saves them in Pipedrive (/api/lead); falls back to the visitor's email app if the service can't be reached */
 /* contact form: friendly inline validation */
 const chk=(el,force)=>{const w=el.closest('.fld');if(!w)return true;const v=el.value.trim();let m='';
  if(el.required&&!v)m=el.id==='f-msg'?'A line or two about your business helps us reply properly.':el.id==='f-email'?'We need your email to reply.':'Please add your name.';
@@ -2153,10 +2153,14 @@ f.addEventListener('submit',async e=>{
   const data={access_key:f.elements.access_key.value,subject:`New website enquiry: ${name}${biz?' ('+biz+')':''}`,from_name:'Pixelle website',replyto:email,
     'Name':name,'Business':biz||'-','Email':email,'Phone':phone||'-','Help with':helps,'Budget':budget,'Message':msg,botcheck:false};
   sending=true;sb.disabled=true;sb.classList.add('busy');sb.querySelector('.bl').textContent='Sending…';
+  /* also save the enquiry in the Pipedrive CRM (src/worker.js); the enquiry counts as sent if either the email or the CRM gets it */
+  const crm=fetch('/api/lead',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({name,business:biz,email,phone,help:helps,budget,message:msg,page:location.href,botcheck:false})}).then(r=>r.ok).catch(()=>false);
   try{
-    const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
-    const j=await r.json().catch(()=>({}));
-    if(!r.ok||!j.success)throw new Error(j.message||r.status);
+    try{
+      const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok||!j.success)throw new Error(j.message||r.status);
+    }catch(x){if(!await crm)throw x}
     f.reset();f.querySelectorAll('.fld').forEach(x=>x.classList.remove('ok','bad'));f.classList.add('sent');doneMsg.textContent=`Thanks ${name.split(' ')[0]}! We’ll reply to ${email} within one business day.`;done.style.display='block';
     done.scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'});
   }catch(x){
